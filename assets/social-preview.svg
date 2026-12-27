@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="640" viewBox="0 0 1280 640" font-family="'Segoe UI', Arial, Helvetica, sans-serif">
+<rect width="1280" height="640" fill="#1d1b3a"/>
+<g font-size="96" font-weight="700" letter-spacing="-2" fill="#fff"><text x="80" y="236">Dark</text><text x="80" y="336">Patterns</text></g>
+<g font-size="32" fill="#cfcbf2"><text x="82" y="412">16 tricks websites play,</text><text x="82" y="454">and the fair way to do it</text></g>
+<text x="82" y="560" font-size="26" fill="#ffd36b">github.com/ckgiri/dark-patterns</text>
+<rect x="660" y="165" width="545.6" height="310" rx="19.84" fill="#fff"/>
+<text x="932.8" y="234.44" font-size="32.24" fill="#1d1b3a" text-anchor="middle" font-weight="700">Leaving so soon?</text>
+<rect x="709.6" y="269.16" width="446.4" height="94.24" rx="14.88" fill="#ff5c5c"/>
+<text x="932.8" y="328.68" font-size="34.72" fill="#fff" text-anchor="middle" font-weight="700">YES, KEEP PAYING</text>
+<text x="932.8" y="420.44" font-size="14.88" fill="#6f6f7d" text-anchor="middle" font-weight="400">no thanks, i do not like good things</text>
+</svg>

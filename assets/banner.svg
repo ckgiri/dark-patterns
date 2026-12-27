@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 360" role="img" aria-label="Dark Patterns. 16 tricks websites play, and the fair way to do it." font-family="'Segoe UI', Arial, Helvetica, sans-serif">
+<rect width="1200" height="360" rx="16" fill="#1d1b3a"/>
+<text x="60" y="140" font-size="60" font-weight="700" fill="#fff">Dark</text><text x="60" y="208" font-size="60" font-weight="700" fill="#fff">Patterns</text>
+<text x="60" y="262" font-size="23" fill="#cfcbf2">16 tricks websites play, and the fair way</text>
+<rect x="680" y="55" width="440" height="250" rx="16" fill="#fff"/>
+<text x="900" y="111" font-size="26" fill="#1d1b3a" text-anchor="middle" font-weight="700">Leaving so soon?</text>
+<rect x="720" y="139" width="360" height="76" rx="12" fill="#ff5c5c"/>
+<text x="900" y="187" font-size="28" fill="#fff" text-anchor="middle" font-weight="700">YES, KEEP PAYING</text>
+<text x="900" y="261" font-size="12" fill="#6f6f7d" text-anchor="middle" font-weight="400">no thanks, i do not like good things</text>
+</svg>
