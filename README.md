@@ -13,7 +13,7 @@
 
 <p align="center">
 
-[The 16 tricks](#the-16-tricks) · [Check your site](#check-your-own-site) · [If you got tricked](#if-you-got-tricked) · [The laws](#is-this-even-legal) · [Questions](#questions-people-ask)
+[The 16 tricks](#the-16-tricks) · [Check your site](#check-your-own-site) · [If you got tricked](#if-you-got-tricked) · [The laws](#is-this-even-legal) · [Questions](#questions-people-ask) · [References](#references)
 
 </p>
 
@@ -228,6 +228,32 @@ In 2019, researchers looked at about 11,000 shopping sites and found dark patter
 
 **Who came up with the name?**
 Harry Brignull, who started a website about it in 2010. It is now called [Deceptive Patterns](https://www.deceptive.design/types), and it is the best place to see real examples and court cases.
+
+## References
+
+**Easy to read**
+
+- [Six dark patterns used to manipulate you when shopping online](https://www.oecd.org/en/blogs/2024/09/six-dark-patterns-used-to-manipulate-you-when-shopping-online.html): a short article from the OECD
+- [Types of deceptive pattern](https://www.deceptive.design/types): real examples, laws and cases, from the person who named dark patterns
+- [How do we end up making decisions we don't want?](https://competitionandmarkets.blog.gov.uk/2022/04/07/online-choice-architecture-how-do-we-end-up-making-decisions-we-dont-want/): a blog post from the UK's competition authority
+
+**Research and reports**
+
+- [Dark Patterns at Scale](https://webtransparency.cs.princeton.edu/dark-patterns/): the study of 11,000 shopping sites (Princeton and Chicago, 2019)
+- [Bringing Dark Patterns to Light](https://www.ftc.gov/system/files/ftc_gov/pdf/P214800%20Dark%20Patterns%20Report%209.14.2022%20-%20FINAL.pdf): report by the US consumer protection agency, the FTC (PDF, 2022)
+- [Dark commercial patterns](https://www.oecd.org/en/publications/2022/10/dark-commercial-patterns_9f6169cd.html): how common they are and what harm they do (OECD, 2022)
+- [Online choice architecture](https://www.gov.uk/government/publications/online-choice-architecture-how-digital-design-can-harm-competition-and-consumers): how design changes what people choose (UK, 2022)
+
+**Laws and official advice**
+
+- India: [government news on the 13 dark patterns](https://pib.gov.in/PressReleasePage.aspx?PRID=1983994) (2023) and the [text of the 2026 online shopping rules](https://taxguru.in/corporate-law/consumer-protection-commerce-amendment-rules-2026.html) (on TaxGuru, a private website)
+- European Union: [Digital Services Act, Article 25](https://www.eu-digital-services-act.com/Digital_Services_Act_Article_25.html) (on a private website), and [how to spot and avoid these designs on social media](https://www.edpb.europa.eu/documents/guideline/guidelines-032022-on-deceptive-design-patterns-in-social-media-platform_en) (2023)
+- United States: [the law on online subscriptions](https://www.law.cornell.edu/uscode/text/15/8403)
+- California: [advice on dark patterns and privacy](https://www.cppa.ca.gov/pdf/enfadvisory202402.pdf) (PDF, 2024)
+
+**A critical view**
+
+- [A certificate is not compliance](https://internetfreedom.in/a-certificate-is-not-compliance-and-the-e-commerce-amendment-rules-2026-forget-that/): the Internet Freedom Foundation on India's new yearly check
 
 ## Help this page grow
 
